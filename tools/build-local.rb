@@ -11,6 +11,6 @@ require 'bigdecimal'
 $LOAD_PATH.unshift(File.join(gem_root, 'gems/concurrent-ruby-1.3.8/lib/concurrent-ruby'))
 Dir[File.join(gem_root, 'gems/*/lib')].reject { |path| path.match?(%r{/(json-|bigdecimal-|eventmachine-|http_parser)}) }.each { |path| $LOAD_PATH.unshift(path) }
 require 'jekyll'
-config = Jekyll.configuration('source' => root, 'destination' => File.join(root, '_site'), 'baseurl' => ARGV.fetch(0, '/myWebPage'), 'disable_disk_cache' => true)
+config = Jekyll.configuration('source' => root, 'destination' => File.join(root, '_site'), 'baseurl' => ARGV.fetch(0, '/homepage'), 'disable_disk_cache' => true)
 Jekyll::Site.new(config).process
 puts 'Jekyll static build complete.'

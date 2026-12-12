@@ -10,12 +10,14 @@ Teaching materials are now published as PDFs supplied by the author. The former 
 
 ## Publish on GitHub Pages
 
-1. Create a new public repository in `AdemirCamargo57`, for example `myWebPage`. Keep the existing `gqteaWinToga` repository separate.
+1. Create a new public repository in `AdemirCamargo57`, for example `homepage`. Keep the existing `gqteaWinToga` repository separate.
 2. Upload this website's source files, including the hidden `.github` folder. If using the provided source ZIP, extract it first and upload its contents, not the ZIP itself.
 3. Use `main` as the default branch. The workflow in `.github/workflows/pages.yml` runs on pushes to `main`.
 4. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source.
 5. Open **Actions → Build and deploy academic website**. Run it manually if the initial push occurred before Pages was enabled. Wait for both the build and deployment jobs to finish successfully.
-6. Open the URL returned by the deployment. For a repository named `myWebPage`, the expected address is `https://ademircamargo57.github.io/myWebPage/`.
+6. Open the URL returned by the deployment. For a repository named `homepage`, the expected address is `https://ademircamargo57.github.io/homepage/`.
+
+The repository was first published as `myWebPage`. To complete the rename to `homepage`, open **Settings → General → Repository name** on GitHub, rename it to `homepage`, and then push. GitHub redirects Git operations from the old repository name, but it does not redirect the old Pages address `https://ademircamargo57.github.io/myWebPage/`; update any external links that point there.
 
 The workflow reads the correct path prefix from GitHub Pages, so a different repository name works without editing every link. For local builds, update `baseurl` in `_config.yml` to match the repository name. If using the account-root repository `AdemirCamargo57.github.io`, set `baseurl: ""`.
 
@@ -66,7 +68,7 @@ Keep `/teaching/` as the page address so existing navigation links continue to w
 
 ## Add a publication
 
-Add an object to `_data/publications.json`, using an existing entry as a model. Required fields are `id`, `title`, `authors`, `journal`, `year`, `date`, `doi`, `url`, `type`, `source`, and `bib_path`. Use a unique ID, `YYYY-MM-DD` for `date`, and one of `journal-article`, `preprint`, or `conference-paper` for `type`. Use `0000-01-01` for sorting an undated record and `Undated` for its displayed year. Use empty strings for unknown fields rather than inventing values.
+Add an object to `_data/publications.json`, using an existing entry as a model. Required fields are `id`, `title`, `authors`, `journal`, `year`, `date`, `doi`, `url`, `type`, `source`, and `bib_path`. Use a unique ID, `YYYY-MM-DD` for `date`, and one of `journal-article`, `preprint`, or `conference-paper` for `type`. Use `0000-01-01` for sorting an undated record and `Undated` for its displayed year. Use empty strings for unknown fields rather than inventing values. Optional `volume` and `pages` fields (the article number for journals that use one) appear after the journal name when present. Write `authors` as `Given Family` names separated by a semicolon and a space.
 
 For a DOI link, put the bare identifier in `doi` and the complete `https://doi.org/...` URL in `url`. Keep publisher links and manuscript links distinct. Retain the original published title even when it is in Portuguese.
 
@@ -80,7 +82,7 @@ With Ruby and Bundler installed:
 
 ```text
 bundle install
-bundle exec jekyll serve --baseurl /myWebPage
+bundle exec jekyll serve --baseurl /homepage
 ```
 
 Open the local URL printed by Jekyll. For a one-time static build, use `bundle exec jekyll build`. Windows users can use RubyInstaller with its development toolchain, or run the build in a suitable Linux environment. The deployed site is ordinary HTML, CSS, images, and a small JavaScript file; Ruby is only a build dependency.
@@ -105,4 +107,4 @@ PDFs contain their own equations, figures, and formatting. Readers can use their
 
 ## Verification and deployment status
 
-The site was built locally using Jekyll 4.4.1. Local static builds used the real Jekyll renderer with its dependencies loaded directly, avoiding optional Windows live-reload extensions. The PDF update is checked through a Jekyll build, local link and PDF checks, and browser layout review. The public site is hosted at `https://ademircamargo57.github.io/myWebPage/`; local changes reach it after you commit and push to `main`.
+The site was built locally using Jekyll 4.4.1. Local static builds used the real Jekyll renderer with its dependencies loaded directly, avoiding optional Windows live-reload extensions. The PDF update is checked through a Jekyll build, local link and PDF checks, and browser layout review. The public site is hosted at `https://ademircamargo57.github.io/homepage/` once the repository is renamed to `homepage`; local changes reach it after you commit and push to `main`.

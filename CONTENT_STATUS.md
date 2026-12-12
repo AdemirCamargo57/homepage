@@ -1,12 +1,12 @@
 # Content migration and review status
 
-Updated: November 1, 2026.
+Updated: December 12, 2026.
 
 ## Website
 
-Implemented: all seven agreed sections, responsive layouts, publication search and filters, downloadable BibTeX, a weekly PDF teaching catalog, print styles, GitHub Pages deployment workflow, and maintenance instructions.
+Implemented: all seven agreed sections, responsive layouts, publication search and filters, downloadable BibTeX, a weekly PDF teaching catalog, print styles, GitHub Pages deployment workflow, and maintenance instructions. Each page has its own meta description.
 
-The site is published at https://ademircamargo57.github.io/myWebPage/. This PDF catalog update is local until committed and pushed to the repository. No domain or DNS changes are part of this update.
+The site was first published at <https://ademircamargo57.github.io/myWebPage/>. The base path is now `/homepage`, matching a rename of the GitHub repository to `homepage`; the new address is <https://ademircamargo57.github.io/homepage/> once the repository is renamed and the change is pushed. GitHub Pages does not redirect the old project address. No domain or DNS changes are part of this update.
 
 ## Biography
 
@@ -22,21 +22,31 @@ Five name-match records in ORCID are excluded **as confirmed by the author**: Pe
 
 This is a complete reconciliation of the **journal-article list supplied**, not a claim that all lifetime conference presentations, books, chapters, or other outputs have been recovered. The CV's summary mentions additional output categories without full itemized records in this export. Add those if a complete all-output bibliography is desired.
 
+Author lists are displayed in a single `Given Family` style. Records imported from the Lattes CV in uppercase `FAMILY, GIVEN` form use the Crossref author names where Crossref lists the same authors in the same order; otherwise the CV names are reformatted without changing order or spelling, apart from restoring missing final periods on initials and the accent in “João.” Older *Revista Processos Químicos* records keep the CV author lists because their Crossref metadata differs in order and names. BibTeX author fields for these records use `Family, Given` form.
+
+The Journal of Molecular Liquids article on vitamin C photostability (DOI 10.1016/j.molliq.2026.129866) now includes volume 459 and article number 129866, confirmed against its Crossref record. The related conference abstract, “Photostability of Vitamin C: Surface Hopping Dynamics and intramolecular load transfer analysis,” remains undated: its proceedings page could not be retrieved automatically and no other source confirmed the event or year. A doubled `http://https://` prefix in the Multi-Science Journal record (2015) was corrected.
+
 ## Teaching Materials — PDF catalog
 
 The teaching section now publishes author-supplied PDFs. All 13 former Markdown and HTML lesson sources and their dedicated lesson layout were removed. Main site pages and unrelated biography, research, contact, publication, and navigation behavior are preserved. The lesson collection, lesson-only JavaScript, and external MathJax loader are no longer used.
 
 The public page remains at `/teaching/`, with the navigation label **Teaching Materials**. Entries are sorted by numeric week in ascending order. Each entry displays its publication date, title, optional page count, and a short description. PDF links explicitly indicate that they open in a new tab and use `target="_blank"` with `rel="noopener noreferrer"`.
 
-### First material
+### Current catalog
 
-- Date: November 1, 2026
-- Title: Calculus of Variations
-- File: `assets/teaching/CAP_I_A_EN.pdf`
-- Length: 18 pages
-- Description: variational methods, the Euler–Lagrange equations, Fermat's principle and least action, conservation laws, multiple dependent variables, and holonomic constraints.
+The catalog lists seven PDFs, posted between November 1 and November 11, 2026. Page counts were checked against the files.
 
-The PDF supplied in `_lessons/CAP_I_A_EN.pdf` was moved intact to `assets/teaching/CAP_I_A_EN.pdf`; its contents were not edited. Its title, contents, and length were read to prepare the catalog entry. The original curriculum PDF remains excluded from Git and the published website.
+| Week | Title | File | Pages |
+| --- | --- | --- | --- |
+| 1 | Calculus of Variations | `CAP_I_A_EN.pdf` | 18 |
+| 2 | Functionals | `CAP_I_B_EN.pdf` | 28 |
+| 3 | Lagrange Multipliers | `CAP_I_C_EN.pdf` | 5 |
+| 4 | Finite Difference Method | `CAP_I_D_EN.pdf` | 3 |
+| 5 | The Verlet Algorithm | `CAP_I_E_EN.pdf` | 7 |
+| 6 | Vector Spaces | `CAP_I_F_EN.pdf` | 20 |
+| 7 | Natural Transition Orbitals (NTOs) | `CAP_VI_C_EN.pdf` | 18 |
+
+The PDFs are author-supplied and published unedited. The homepage lists the first three entries, each linking to its own entry in the catalog (`/teaching/#material-<week>`). The four images left over from the removed molecular-properties lesson are no longer published; a local copy is kept in `working/removed-lesson-assets/`. The original curriculum PDF remains excluded from Git and the published website.
 
 ### Weekly updates
 
@@ -48,4 +58,4 @@ Old lesson URLs no longer publish content. The current catalog remains at the ex
 
 Build and verification results for this update are recorded locally in `working/validation.json`. Checks cover the main HTML pages, local links and fragments, PDF new-tab attributes, matching source/build PDF bytes, bibliography files, and removal of generated HTML lesson pages. The existing deployment workflow remains unchanged.
 
-The catalog PDF was opened by clicking its link in the browser: it loaded in a separate tab while the catalog stayed open. The built-in viewer showed 18 pages. The catalog had no page-level horizontal overflow in the observed narrow preview, and publication search returned 8 of 102 records for “solvation.”
+When the catalog was first published, its PDF opened in a separate tab while the catalog stayed open, the catalog had no page-level horizontal overflow in a narrow preview, and publication search returned 8 of 102 records for “solvation.” The December 12, 2026 update was checked with a Jekyll build and `tools/validate_site.py`; it was not reviewed in a browser.

@@ -1,5 +1,6 @@
 ---
 title: About
+description: "Academic biography of Ademir Camargo: education in chemistry and mathematics, postdoctoral research, and teaching and research at the State University of Goiás."
 permalink: /about/
 ---
 <div class="page-heading"><span class="eyebrow">Academic profile</span><h1>About me</h1><p class="deck">A career in physical chemistry, mathematics, and the computational study of molecules.</p></div>

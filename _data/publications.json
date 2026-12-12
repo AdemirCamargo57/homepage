@@ -17,6 +17,8 @@
     "title": "Vitamin C photostability: surface hopping dynamics and intramolecular charge transfer analysis in gas phase and aqueous solution",
     "authors": "Yago F. Lopes; Wilson R.L. Filho; Lóide O. Sallum; Lilian T.F. de M. Camargo; Allane C.C. Rodrigues; R. Luciano; Ademir J. Camargo",
     "journal": "Journal of Molecular Liquids",
+    "volume": "459",
+    "pages": "129866",
     "year": "2026",
     "date": "2026-10-01",
     "doi": "10.1016/j.molliq.2026.129866",
@@ -80,7 +82,7 @@
   {
     "id": "camargo-223236489",
     "title": "Structural studies, solubility, and aqueous solvation of Vitamin B6 using Car-Parrinello Molecular Dynamics",
-    "authors": "Wilson R.L. Filho; Lóide O. Sallum; Yago F. Lopes; Lilian T.F. de M. Camargo; Allane C.C. Rodrigues; Ademir.J. Camargo",
+    "authors": "Wilson R.L. Filho; Lóide O. Sallum; Yago F. Lopes; Lilian T.F. de M. Camargo; Allane C.C. Rodrigues; Ademir J. Camargo",
     "journal": "Computational and Theoretical Chemistry",
     "year": "2025",
     "date": "2025-11-01",
@@ -184,7 +186,7 @@
   {
     "id": "camargo-157763336",
     "title": "Exploring the aqueous solubility and intermolecular interactions of diclofenac Diethylammonium: A molecular modeling study in solid state and solvation processes",
-    "authors": "Allane C. C. Rodrigues; Lóide O. Sallum; Antônio S. N. Aguiar; Ademir.J. Camargo; Heibbe C. B. Oliveira; Hamilton B. Napolitano",
+    "authors": "Allane C. C. Rodrigues; Lóide O. Sallum; Antônio S. N. Aguiar; Ademir J. Camargo; Heibbe C. B. Oliveira; Hamilton B. Napolitano",
     "journal": "Journal of Molecular Liquids",
     "year": "2024",
     "date": "2024-05-01",
@@ -223,7 +225,7 @@
   {
     "id": "camargo-153453373",
     "title": "Fundamentos da Dinâmica Molecular Ab Initio",
-    "authors": "Nayara D. Coutinho; Lilian T.  F. M. Camargo; Ademir J. Camargo",
+    "authors": "Nayara D. Coutinho; Lilian T. F. M. Camargo; Ademir J. Camargo",
     "journal": "Revista Processos Químicos",
     "year": "2023",
     "date": "2023-10-13",
@@ -301,7 +303,7 @@
   {
     "id": "camargo-153453870",
     "title": "Chlorine- and Nitro-Substitutions on Crystal Packaging of a Novel Quinolone Derivatives",
-    "authors": "Ricardo  Rodrigues Ternavisk; Jean  Marcos Ferreira Custodio; Giulio  Demetrius Creazzo D'Oliveira; Caridad  Noda Perez; Igor  Dalarmelino Borges; Paulo  Henrique Silva; Allen  G. Oliver; Hamilton Napolitano; Ademir Camargo",
+    "authors": "Ricardo Rodrigues Ternavisk; Jean Marcos Ferreira Custodio; Giulio Demetrius Creazzo D'Oliveira; Caridad Noda Perez; Igor Dalarmelino Borges; Paulo Henrique Silva; Allen G. Oliver; Hamilton Napolitano; Ademir Camargo",
     "journal": "",
     "year": "2023",
     "date": "2023-01-01",
@@ -366,7 +368,7 @@
   {
     "id": "camargo-111662694",
     "title": "Structural insights and supramolecular description of Gliclazide and its Impurity F",
-    "authors": "SANTOS, MARDEN O.; BORGES, IGOR D.; SANTIN, LAURIANE G.; OLIVEIRA, SOLEMAR S.;ROSSETO, LUCIMAR P.; SALLUM, LOIDE O.; Camargo, Ademir J.; FAJEMIROYE, JAMES O.;PERJESI, PAL; Napolitano, Hamilton B",
+    "authors": "Marden O. Santos; Igor D. Borges; Lauriane G. Santin; Solemar S. Oliveira; Lucimar P. Rosseto; Loide O. Sallum; Ademir J. Camargo; James O. Fajemiroye; Pal Perjesi; Hamilton B. Napolitano",
     "journal": "Computational and Theoretical Chemistry",
     "year": "2022",
     "date": "2022-06-01",
@@ -392,7 +394,7 @@
   {
     "id": "camargo-107489906",
     "title": "An Update on the synthesis and pharmacological properties of pyrazoles obtained from Chalcone",
-    "authors": "QUEIROZ, JAQUELINE E; DIAS, LUCAS D; VERDE, GIULIANA M VILA; AQUINO, GILBERTO LB;CAMARGO, ADEMIR J",
+    "authors": "Jaqueline E. Queiroz; Lucas D. Dias; Giuliana M. Vila Verde; Gilberto L.B. Aquino; Ademir J. Camargo",
     "journal": "Current Organic Chemistry",
     "year": "2022",
     "date": "2022-01-19",
@@ -418,7 +420,7 @@
   {
     "id": "camargo-107690136",
     "title": "Synthesis and Molecular Modeling Study of Two Bromo-Dimethoxybenzaldehydes",
-    "authors": "BORGES, IGOR; NAVARRETE, ANGÉLICA; AGUIRRE, GERARDO; AGUIAR, ANTÔNIO;OLIVEIRA, SOLEMAR; CAMARGO, ADEMIR; NAPOLITANO, HAMILTON",
+    "authors": "Igor Borges; Angélica Navarrete; Gerardo Aguirre; Antônio Aguiar; Solemar Oliveira; Ademir Camargo; Hamilton Napolitano",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2022",
     "date": "2022-01-01",
@@ -444,7 +446,7 @@
   {
     "id": "camargo-101928995",
     "title": "Aqueous solvation study of melatonin using ab initio molecular dynamics",
-    "authors": "RODRIGUES, ALLANE C.C.; DE M. CAMARGO, LILIAN T.F.; FRANCISCO LOPES, YAGO;SALLUM, LÓIDE O.; Napolitano, Hamilton B.; Camargo, Ademir J",
+    "authors": "Allane C.C. Rodrigues; Lilian T.F. de M. Camargo; Yago Francisco Lopes; Lóide O. Sallum; Hamilton B. Napolitano; Ademir J. Camargo",
     "journal": "Journal of Molecular Liquids",
     "year": "2021",
     "date": "2021-12-01",
@@ -457,7 +459,7 @@
   {
     "id": "camargo-99029517",
     "title": "Synthesis and Structural Studies of Two New Anthracene Derivatives",
-    "authors": "COSTA, ROGÉRIO F.; OLIVEIRA, MARILENE S.; AGUIAR, ANTÔNIO S. N.; CUSTODIO, JEAN M.F.; DI MASCIO, PAOLO; SABINO, JOSÉ R.; VERDE, GIULIANA V.; SOUZA, JOÃO CARLOS PERBONEDE; SANTIN, LAURIANE G.; Camargo, Ademir J.; BARBOSA, INAYA C.; OLIVEIRA, SOLEMAR S.;Napolitano, Hamilton B",
+    "authors": "Rogério F. Costa; Marilene S. Oliveira; Antônio S. N. Aguiar; Jean M. F. Custodio; Paolo Di Mascio; José R. Sabino; Giuliana V. Verde; João Carlos Perbone de Souza; Lauriane G. Santin; Ademir J. Camargo; Inaya C. Barbosa; Solemar S. Oliveira; Hamilton B. Napolitano",
     "journal": "Crystals",
     "year": "2021",
     "date": "2021-08-12",
@@ -470,7 +472,7 @@
   {
     "id": "camargo-91347675",
     "title": "Effect of ortho- and para-chlorine substitution on hydroxychlorochalcone.",
-    "authors": "COSTA, ROGÉRIO F.; AGUIAR, ANTÔNIO S. N.; BORGES, IGOR D.; TERNAVISK, RICARDO;VALVERDE, CLODOALDO; Camargo, Ademir J.; BRAZ, DELSON; Napolitano, Hamilton B.;OLIVEIRA, SOLEMAR S",
+    "authors": "Rogério F. Costa; Antônio S. N. Aguiar; Igor D. Borges; Ricardo Ternavisk; Clodoaldo Valverde; Ademir J. Camargo; Delson Braz; Hamilton B. Napolitano; Solemar S. Oliveira",
     "journal": "Journal of molecular modeling",
     "year": "2021",
     "date": "2021-02-02",
@@ -483,7 +485,7 @@
   {
     "id": "camargo-98590662",
     "title": "A new isostructural halogenated chalcone with optical properties",
-    "authors": "LUDOVICO, GABRIELA S.; BARROS, ITALLO H. S.; SALLUM, LOIDE O.; LIMA, ROSA S.;VALVERDE, CLODOALDO; Camargo, Ademir J.; BASEIA, BASÍLIO; Napolitano, Hamilton B",
+    "authors": "Gabriela S. Ludovico; Itallo H. S. Barros; Loide O. Sallum; Rosa S. Lima; Clodoaldo Valverde; Ademir J. Camargo; Basílio Baseia; Hamilton B. Napolitano",
     "journal": "Journal of Molecular Modeling",
     "year": "2021",
     "date": "2021-02-01",
@@ -509,7 +511,7 @@
   {
     "id": "camargo-91347584",
     "title": "Halogen bonds on substituted dibromonitrobenzene derivatives.",
-    "authors": "TERNAVISK, RICARDO R.; DUARTE, VITOR S.; CUSTÓDIO, JEAN M. F.; HERNÁNDEZ,GERARDO A.; ROMERO, JOSÉ A.; Camargo, Ademir J.; Napolitano, Hamilton B",
+    "authors": "Ricardo R. Ternavisk; Vitor S. Duarte; Jean M. F. Custódio; Gerardo A. Hernández; José A. Romero; Ademir J. Camargo; Hamilton B. Napolitano",
     "journal": "Journal of molecular modeling",
     "year": "2020",
     "date": "2020-10-26",
@@ -522,7 +524,7 @@
   {
     "id": "camargo-80880630",
     "title": "Synthesis, characterization, and computational study of a new heteroaryl chalcone",
-    "authors": "AGUIAR, ANTÔNIO S. N.; QUEIROZ, JAQUELINE E.; FIRMINO, POLLYANA P.; VAZ, WESLEY F.;Camargo, Ademir J.; DE AQUINO, GILBERTO L. B.; Napolitano, Hamilton B.; OLIVEIRA, SOLEMARS",
+    "authors": "Antônio S. N. Aguiar; Jaqueline E. Queiroz; Pollyana P. Firmino; Wesley F. Vaz; Ademir J. Camargo; Gilberto L. B. de Aquino; Hamilton B. Napolitano; Solemar S. Oliveira",
     "journal": "Journal of Molecular Modeling",
     "year": "2020",
     "date": "2020-09-01",
@@ -548,7 +550,7 @@
   {
     "id": "camargo-78589557",
     "title": "Synthesis and structural studies on (E)-3-(2,6-difluorophenyl)-1-(4-fluorophenyl)prop-2-en-1-one: a promising nonlinear optical material",
-    "authors": "BORGES, I. D.; DANIELLI, J. A. V.; SILVA, V. E. G.; SALLUM, L. O.; QUEIROZ, J. E.; DIAS, L. D.;IERMAK, I.; AQUINO, G. L. B.; CAMARGO, A. J.; VALVERDE, C.; OSÓRIO, F. A. P.; BASEIA, B.;NAPOLITANO, H. B",
+    "authors": "I. D. Borges; J. A. V. Danielli; V. E. G. Silva; L. O. Sallum; J. E. Queiroz; L. D. Dias; I. Iermak; G. L. B. Aquino; A. J. Camargo; C. Valverde; F. A. P. Osório; B. Baseia; H. B. Napolitano",
     "journal": "RSC Advances",
     "year": "2020",
     "date": "2020-01-01",
@@ -561,7 +563,7 @@
   {
     "id": "camargo-68281785",
     "title": "A Comprehensive Topological Analysis of a Novel Flavonoid Extracted from Brazilian Cerrado Plants",
-    "authors": "SILVA, MARIANNA C.; SALLUM, LÓIDE O.; MENEZES, ANTÔNIO C. S.; Camargo, Ademir J.;Napolitano, Hamilton B",
+    "authors": "Marianna C. Silva; Lóide O. Sallum; Antônio C. S. Menezes; Ademir J. Camargo; Hamilton B. Napolitano",
     "journal": "ChemistrySelect",
     "year": "2019",
     "date": "2019-12-19",
@@ -574,7 +576,7 @@
   {
     "id": "camargo-64163275",
     "title": "Uma Revisão Sistemática sobre Interações de Halogênio em Derivados de Nitrobenzeno Substituídos",
-    "authors": "TERNAVISK, RICARDO R.; HERNÁNDEZ, GERARDO A.; CUSTÓDIO, JEAN M. F.; Camargo,Ademir J.; Napolitano, Hamilton B",
+    "authors": "Ricardo R. Ternavisk; Gerardo A. Hernández; Jean M. F. Custódio; Ademir J. Camargo; Hamilton B. Napolitano",
     "journal": "Revista Processos Químicos",
     "year": "2019",
     "date": "2019-08-27",
@@ -587,7 +589,7 @@
   {
     "id": "camargo-68281654",
     "title": "Theoretical Studies on the Glucosamine: A Systematic Review",
-    "authors": "T. F. M. CAMARGO, LILIAN; J. CAMARGO, ADEMIR",
+    "authors": "Lilian T. F. M. Camargo; Ademir J. Camargo",
     "journal": "Revista Virtual de Química",
     "year": "2019",
     "date": "2019-01-01",
@@ -600,7 +602,7 @@
   {
     "id": "camargo-64162468",
     "title": "Molecular modeling on cytotoxic activity of a new terpenoid-like bischalcone",
-    "authors": "SALLUM, LÓIDE; SIQUEIRA, VERA; CUSTODIO, JEAN; BORGES, NÁDIA; LIMA, ALINY PEREIRADE; ABREU, DAVI; SILVEIRA-LACERDA, ELISÂNGELA DE PAULA; LIMA, ROSA; MARTINS-OLIVEIRA,ALISSON; CAMARGO, ADEMIR JOAO; NAPOLITANO, HAMILTON",
+    "authors": "Lóide Sallum; Vera Siqueira; Jean Custodio; Nádia Borges; Aliny Pereira de Lima; Davi Abreu; Elisângela de Paula Silveira-Lacerda; Rosa Lima; Alisson Martins-Oliveira; Ademir João Camargo; Hamilton Napolitano",
     "journal": "New Journal of Chemistry",
     "year": "2019",
     "date": "2019-01-01",
@@ -613,7 +615,7 @@
   {
     "id": "camargo-64162432",
     "title": "Synthesis, Antimicrobial Activity and Structure-Activity Relationship of Some 5-Arylidene-thiazolidine-2,4-dione Derivatives",
-    "authors": "De Paiva, R.K.C.; Da Silva, J.F.; Moreira, H.A.; Pinto, O.G.; Camargo, L.T.F.M.; Naves, P.L.F.; Camargo, A.J.; Ribeiro, L.; Ramos, L.M.",
+    "authors": "R.K.C. De Paiva; J.F. Da Silva; H.A. Moreira; O.G. Pinto; L.T.F.M. Camargo; P.L.F. Naves; A.J. Camargo; L. Ribeiro; L.M. Ramos",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2019",
     "date": "2019-01-01",
@@ -626,7 +628,7 @@
   {
     "id": "camargo-64162397",
     "title": "Structure–activity relationship of tacrine and its analogues in relation to inhibitory activity against Alzheimer’s disease",
-    "authors": "Vieira, I.; Camargo, L.T.F.M.; Ribeiro, L.; Rodrigues, A.C.C.; Camargo, A.J.",
+    "authors": "I. Vieira; L.T.F.M. Camargo; L. Ribeiro; A.C.C. Rodrigues; A.J. Camargo",
     "journal": "Journal of Molecular Modeling",
     "year": "2019",
     "date": "2019-01-01",
@@ -639,7 +641,7 @@
   {
     "id": "camargo-64162429",
     "title": "Structural studies on dihydropyrimidine derivatives as Mycobacterium tuberculosis coenzyme-A carboxylase inhibitors",
-    "authors": "Sallum, L.O.; Custodio, J.M.F.; Rodrigues, A.C.C.; Ribeiro, J.F.R.; Bezerra, B.P.; Ayala, A.P.; Ramos, L.M.; Camargo, A.J.; Napolitano, H.B.",
+    "authors": "L.O. Sallum; J.M.F. Custodio; A.C.C. Rodrigues; J.F.R. Ribeiro; B.P. Bezerra; A.P. Ayala; L.M. Ramos; A.J. Camargo; H.B. Napolitano",
     "journal": "Zeitschrift fur Kristallographie - Crystalline Materials",
     "year": "2019",
     "date": "2019-01-01",
@@ -652,7 +654,7 @@
   {
     "id": "camargo-64162415",
     "title": "Explicit Aqueous Solvation Treatment of Epinephrine from Car-Parrinello Molecular Dynamics: Effect of Hydrogen Bonding on the Electronic Absorption Spectrum",
-    "authors": "Neto, A.P.V.; Machado, D.F.S.; Lopes, T.O.; Camargo, A.J.; De Oliveira, H.C.B.",
+    "authors": "A.P.V. Neto; D.F.S. Machado; T.O. Lopes; A.J. Camargo; H.C.B. De Oliveira",
     "journal": "Journal of Physical Chemistry B",
     "year": "2018",
     "date": "2018-01-01",
@@ -665,7 +667,7 @@
   {
     "id": "camargo-64606106",
     "title": "Estudo Teórico dos Parâmetros Estruturais da Cafeína no Vácuo Usando Dinâmica Molecular de Car-Parrinello",
-    "authors": "TOLEDO, E. M.; SIQUEIRA, A. B.; RIBEIRO, F. S.; SANTOSA, T. V.; CAMARGO, A. J.;OLIVEIRA, S. S",
+    "authors": "E. M. Toledo; A. B. Siqueira; F. S. Ribeiro; T. V. Santosa; A. J. Camargo; S. S. Oliveira",
     "journal": "Revista Processos Químicos",
     "year": "2017",
     "date": "2017-01-02",
@@ -678,7 +680,7 @@
   {
     "id": "camargo-64162394",
     "title": "Conformation analysis of a novel fluorinated chalcone",
-    "authors": "Carvalho, P.S.; Custodio, J.M.F.; Vaz, W.F.; Cirilo, C.C.; Cidade, A.F.; Aquino, G.L.B.; Campos, D.M.B.; Cravo, P.; Coelho, C.J.; Oliveira, S.S.; Camargo, A.J.; Napolitano, H.B.",
+    "authors": "P.S. Carvalho; J.M.F. Custodio; W.F. Vaz; C.C. Cirilo; A.F. Cidade; G.L.B. Aquino; D.M.B. Campos; P. Cravo; C.J. Coelho; S.S. Oliveira; A.J. Camargo; H.B. Napolitano",
     "journal": "Journal of Molecular Modeling",
     "year": "2017",
     "date": "2017-01-01",
@@ -691,7 +693,7 @@
   {
     "id": "camargo-64162396",
     "title": "Synthesis, characterization, and computational study of the supramolecular arrangement of a novel cinnamic acid derivative",
-    "authors": "Oliveira, S.S.; Santin, L.G.; Almeida, L.R.; Malaspina, L.A.; Lariucci, C.; Silva, J.F.; Fernandes, W.B.; Aquino, G.L.B.; Gargano, R.; Camargo, A.J.; Napolitano, H.B.",
+    "authors": "S.S. Oliveira; L.G. Santin; L.R. Almeida; L.A. Malaspina; C. Lariucci; J.F. Silva; W.B. Fernandes; G.L.B. Aquino; R. Gargano; A.J. Camargo; H.B. Napolitano",
     "journal": "Journal of Molecular Modeling",
     "year": "2017",
     "date": "2017-01-01",
@@ -704,7 +706,7 @@
   {
     "id": "camargo-64162400",
     "title": "Substitution effect on a hydroxylated chalcone: Conformational, topological and theoretical studies",
-    "authors": "Custodio, J.M.F.; Vaz, W.F.; de Andrade, F.M.; Camargo, A.J.; Oliveira, G.R.; Napolitano, H.B.",
+    "authors": "J.M.F. Custodio; W.F. Vaz; F.M. de Andrade; A.J. Camargo; G.R. Oliveira; H.B. Napolitano",
     "journal": "Journal of Molecular Structure",
     "year": "2017",
     "date": "2017-01-01",
@@ -717,7 +719,7 @@
   {
     "id": "camargo-64162414",
     "title": "A novel dihydrocoumarin under experimental and theoretical characterization",
-    "authors": "Vaz, W.F.; Custodio, J.M.F.; Rodrigues, N.M.N.; Santin, L.G.; Oliveira, S.S.; Gargano, R.; Osório, F.A.P.; Aquino, G.L.B.; Camargo, A.J.; Oliveira, M.S.; Napolitano, H.B.",
+    "authors": "W.F. Vaz; J.M.F. Custodio; N.M.N. Rodrigues; L.G. Santin; S.S. Oliveira; R. Gargano; F.A.P. Osório; G.L.B. Aquino; A.J. Camargo; M.S. Oliveira; H.B. Napolitano",
     "journal": "Journal of Molecular Modeling",
     "year": "2017",
     "date": "2017-01-01",
@@ -730,7 +732,7 @@
   {
     "id": "camargo-64162424",
     "title": "Contribution of directional dihydrogen interactions in the supramolecular assembly of single crystals: Quantum chemical and structural investigation of C17H17N3O2 azine",
-    "authors": "De Almeida, L.R.; Carvalho, P.S.; Napolitano, H.B.; Oliveira, S.S.; Camargo, A.J.; Figueredo, A.S.; De Aquino, G.L.B.; Carvalho-Silva, V.H.",
+    "authors": "L.R. De Almeida; P.S. Carvalho; H.B. Napolitano; S.S. Oliveira; A.J. Camargo; A.S. Figueredo; G.L.B. De Aquino; V.H. Carvalho-Silva",
     "journal": "Crystal Growth and Design",
     "year": "2017",
     "date": "2017-01-01",
@@ -743,7 +745,7 @@
   {
     "id": "camargo-64162407",
     "title": "A quantum chemical and chemometrical study of Styrylbenzylsulfones and their analogues with citotoxic activity against prostate cancer cells",
-    "authors": "Dos Santos, D.L.; Paula, C.B.; Carvalho-Silva, V.H.; Camargo, A.J.; Camargo, L.T.F.M.",
+    "authors": "D.L. Dos Santos; C.B. Paula; V.H. Carvalho-Silva; A.J. Camargo; L.T.F.M. Camargo",
     "journal": "Revista Virtual de Quimica",
     "year": "2016",
     "date": "2016-01-01",
@@ -756,7 +758,7 @@
   {
     "id": "camargo-64162409",
     "title": "Stereodirectional Origin of anti-Arrhenius Kinetics for a Tetraatomic Hydrogen Exchange Reaction: Born-Oppenheimer Molecular Dynamics for OH + HBr",
-    "authors": "Coutinho, N.D.; Aquilanti, V.; Silva, V.H.C.; Camargo, A.J.; Mundim, K.C.; De Oliveira, H.C.B.",
+    "authors": "N.D. Coutinho; V. Aquilanti; V.H.C. Silva; A.J. Camargo; K.C. Mundim; H.C.B. De Oliveira",
     "journal": "Journal of Physical Chemistry A",
     "year": "2016",
     "date": "2016-01-01",
@@ -769,7 +771,7 @@
   {
     "id": "camargo-64162422",
     "title": "Methanol Solvation Effect on the Proton Rearrangement of Curcumin's Enol Forms: An Ab Initio Molecular Dynamics and Electronic Structure Viewpoint",
-    "authors": "Santin, L.G.; Toledo, E.M.; Carvalho-Silva, V.H.; Camargo, A.J.; Gargano, R.; Oliveira, S.S.",
+    "authors": "L.G. Santin; E.M. Toledo; V.H. Carvalho-Silva; A.J. Camargo; R. Gargano; S.S. Oliveira",
     "journal": "Journal of Physical Chemistry C",
     "year": "2016",
     "date": "2016-01-01",
@@ -782,7 +784,7 @@
   {
     "id": "camargo-64162419",
     "title": "Structural and theoretical investigation of anhydrous 3,4,5-triacetoxybenzoic acid",
-    "authors": "Carvalho, P.S.; Almeida, L.R.; Araújo Neto, J.H.; Medina, A.C.Q.D.; Menezes, A.C.S.; Sousa, J.E.F.; Oliveira, S.S.; Camargo, A.J.; Napolitano, H.B.",
+    "authors": "P.S. Carvalho; L.R. Almeida; J.H. Araújo Neto; A.C.Q.D. Medina; A.C.S. Menezes; J.E.F. Sousa; S.S. Oliveira; A.J. Camargo; H.B. Napolitano",
     "journal": "PLoS ONE",
     "year": "2016",
     "date": "2016-01-01",
@@ -795,7 +797,7 @@
   {
     "id": "camargo-64162426",
     "title": "Stereodynamical origin of anti-arrhenius kinetics: Negative activation energy and roaming for a four-atom reaction",
-    "authors": "Coutinho, N.D.; Silva, V.H.C.; De Oliveira, H.C.B.; Camargo, A.J.; Mundim, K.C.; Aquilanti, V.",
+    "authors": "N.D. Coutinho; V.H.C. Silva; H.C.B. De Oliveira; A.J. Camargo; K.C. Mundim; V. Aquilanti",
     "journal": "Journal of Physical Chemistry Letters",
     "year": "2015",
     "date": "2015-01-01",
@@ -808,12 +810,12 @@
   {
     "id": "lattes-60",
     "title": "Zeólita Clinoptilolita: Estudo da sua interação com íon cálcio usando dinâmica molecular de Car-Parrinello",
-    "authors": "Carvalho, C.V.M; CAMARGO, A. J.; Campos, J.D.R.; SOUZA, J. A. R.; MOREIRA, D. A",
+    "authors": "C.V.M. Carvalho; A. J. Camargo; J.D.R. Campos; J. A. R. Souza; D. A. Moreira",
     "journal": "Multi-Science Journal",
     "year": "2015",
     "date": "2015-01-01",
     "doi": "",
-    "url": "http://https://www.ifgoiano.edu.br/home/index.php/publicacoes-pesquisa-urutai/647-revista-multi-science",
+    "url": "https://www.ifgoiano.edu.br/home/index.php/publicacoes-pesquisa-urutai/647-revista-multi-science",
     "type": "journal-article",
     "source": "Lattes",
     "bib_path": "/assets/citations/lattes-60.bib"
@@ -821,7 +823,7 @@
   {
     "id": "camargo-64162405",
     "title": "Effect of the methanol molecule on the stabilization of C18H18O4 crystal: Combined theoretical and structural investigation",
-    "authors": "Sallum, L.O.; Napolitano, H.B.; Carvalho, P.D.S.; Cidade, A.F.; De Aquino, G.L.B.; Coutinho, N.D.; Camargo, A.J.; Ellena, J.; De Oliveira, H.C.B.; Silva, V.H.C.",
+    "authors": "L.O. Sallum; H.B. Napolitano; P.D.S. Carvalho; A.F. Cidade; G.L.B. De Aquino; N.D. Coutinho; A.J. Camargo; J. Ellena; H.C.B. De Oliveira; V.H.C. Silva",
     "journal": "Journal of Physical Chemistry A",
     "year": "2014",
     "date": "2014-01-01",
@@ -834,7 +836,7 @@
   {
     "id": "camargo-64162430",
     "title": "Synthesis, characterization, and computational study of a new dimethoxy-chalcone",
-    "authors": "Ternavisk, R.R.; Camargo, A.J.; Machado, F.B.C.; Rocco, J.A.F.F.; Aquino, G.L.B.; Silva, V.H.C.; Napolitano, H.B.",
+    "authors": "R.R. Ternavisk; A.J. Camargo; F.B.C. Machado; J.A.F.F. Rocco; G.L.B. Aquino; V.H.C. Silva; H.B. Napolitano",
     "journal": "Journal of Molecular Modeling",
     "year": "2014",
     "date": "2014-01-01",
@@ -847,7 +849,7 @@
   {
     "id": "camargo-64162399",
     "title": "Biological and structure-activity evaluation of chalcone derivatives against bacteria and fungi",
-    "authors": "Silva, W.A.; Andrade, C.K.Z.; Napolitano, H.B.; Vencato, I.; Lariucci, C.; De Castro, M.M.R.C.; Camargo, A.J.",
+    "authors": "W.A. Silva; C.K.Z. Andrade; H.B. Napolitano; I. Vencato; C. Lariucci; M.M.R.C. De Castro; A.J. Camargo",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2013",
     "date": "2013-01-01",
@@ -860,7 +862,7 @@
   {
     "id": "camargo-64162410",
     "title": "Conformational variability in a new terpenoid-like bischalcone: Structure and theoretical studies",
-    "authors": "Fernandes, W.B.; Malaspina, L.A.; Martins, F.T.; Lião, L.M.; Camargo, A.J.; Lariucci, C.; Noda-Perez, C.; Napolitano, H.B.",
+    "authors": "W.B. Fernandes; L.A. Malaspina; F.T. Martins; L.M. Lião; A.J. Camargo; C. Lariucci; C. Noda-Perez; H.B. Napolitano",
     "journal": "Journal of Structural Chemistry",
     "year": "2013",
     "date": "2013-01-01",
@@ -873,7 +875,7 @@
   {
     "id": "camargo-64162416",
     "title": "Theoretical investigation on ruthenium tetraazaporphyrin as potential nitric oxide carrier in biological systems",
-    "authors": "Lima, J.M.M.; Silva, V.H.C.; Camargo, L.T.F.M.; De Oliveira, H.C.B.; Camargo, A.J.",
+    "authors": "J.M.M. Lima; V.H.C. Silva; L.T.F.M. Camargo; H.C.B. De Oliveira; A.J. Camargo",
     "journal": "Journal of Molecular Modeling",
     "year": "2013",
     "date": "2013-01-01",
@@ -886,7 +888,7 @@
   {
     "id": "camargo-64162402",
     "title": "Structure-activity relationship study of rutaecarpine analogous active against central nervous system cancer",
-    "authors": "Martins, G.R.; Napolitano, H.B.; Camargo, L.T.F.M.; Camargo, A.J.",
+    "authors": "G.R. Martins; H.B. Napolitano; L.T.F.M. Camargo; A.J. Camargo",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2012",
     "date": "2012-01-01",
@@ -899,7 +901,7 @@
   {
     "id": "camargo-64162421",
     "title": "X-ray diffraction and theoretical investigation of the Gedunin crystal structure",
-    "authors": "Carvalho Jr., P.S.; Napolitano, H.B.; Camargo, A.J.; Silva, V.H.C.; Ellena, J.A.; Rocha, W.C.; Vieira, P.C.",
+    "authors": "P.S. Carvalho Jr.; H.B. Napolitano; A.J. Camargo; V.H.C. Silva; J.A. Ellena; W.C. Rocha; P.C. Vieira",
     "journal": "Journal of Molecular Structure",
     "year": "2012",
     "date": "2012-01-01",
@@ -912,7 +914,7 @@
   {
     "id": "camargo-64162420",
     "title": "Theoretical investigation of nitric oxide interaction with aluminum phthalocyanine",
-    "authors": "Silva, V.H.C.; Martins, M.P.; De Oliveira, H.C.B.; Camargo, A.J.",
+    "authors": "V.H.C. Silva; M.P. Martins; H.C.B. De Oliveira; A.J. Camargo",
     "journal": "Journal of Molecular Graphics and Modelling",
     "year": "2011",
     "date": "2011-01-01",
@@ -925,7 +927,7 @@
   {
     "id": "camargo-64162411",
     "title": "Theoretical investigation of the interaction of glycerol with aluminum and magnesium phthalocyanines",
-    "authors": "Silva, V.H.C.; Camargo, L.T.F.M.; Napolitano, H.B.; Pérez, C.N.; Camargo, A.J.",
+    "authors": "V.H.C. Silva; L.T.F.M. Camargo; H.B. Napolitano; C.N. Pérez; A.J. Camargo",
     "journal": "Journal of Molecular Graphics and Modelling",
     "year": "2010",
     "date": "2010-01-01",
@@ -938,7 +940,7 @@
   {
     "id": "camargo-64606529",
     "title": "Aproximações da Mecânica Quântica no Estudo de Propriedades Moleculares",
-    "authors": "CARVALHO, Valter Henrique; CARVALHO JUNIOR, P. S.; Oliveira, H. C. B. de; CAMARGO, A. J",
+    "authors": "Valter Henrique Carvalho; P. S. Carvalho Junior; H. C. B. de Oliveira; A. J. Camargo",
     "journal": "Revista Processos Químicos",
     "year": "2009",
     "date": "2009-07-01",
@@ -951,7 +953,7 @@
   {
     "id": "camargo-64606503",
     "title": "Estudo Teórico da Relação Estrutura Atividade da Indolo [2,1b] Quinazolina e seus Derivados Análogos Contra o Câncer de Ovário",
-    "authors": "Camargo, L. T. F. M.; NAPOLITANO, Hamilton Barbosa; CAMARGO, A. J",
+    "authors": "Lilian T. F. M. Camargo; Hamilton B. Napolitano; Ademir J. Camargo",
     "journal": "Revista Processos Químicos",
     "year": "2009",
     "date": "2009-01-02",
@@ -964,7 +966,7 @@
   {
     "id": "camargo-64606519",
     "title": "Dinâmica Molecular de Car-Parrinello",
-    "authors": "Aguiar, A. S. N.; OLIVEIRA, S. S.; CAMARGO, A. J",
+    "authors": "A. S. N. Aguiar; S. S. Oliveira; A. J. Camargo",
     "journal": "Revista Processos Químicos",
     "year": "2009",
     "date": "2009-01-02",
@@ -977,7 +979,7 @@
   {
     "id": "camargo-64162393",
     "title": "A quantum chemical and chemometrical study of indolo[2,1-b]quinazoline and their analogues with cytotoxic activity against breast cancer cells",
-    "authors": "Camargo, L.T.F.M.; Sena, M.M.; Camargo, A.J.",
+    "authors": "L.T.F.M. Camargo; M.M. Sena; A.J. Camargo",
     "journal": "SAR and QSAR in Environmental Research",
     "year": "2009",
     "date": "2009-01-01",
@@ -990,7 +992,7 @@
   {
     "id": "camargo-64606555",
     "title": "Estudo Químico Quântico da Atividade da Indolo [2,1b] Quinazolina e seus Derivados Análogos Contra o Câncer de Mama",
-    "authors": "Camargo, L. T. F. M.; CAMARGO, A. J.; NAPOLITANO, H. B",
+    "authors": "Lilian T. F. M. Camargo; Ademir J. Camargo; Hamilton B. Napolitano",
     "journal": "Revista Processos Químicos",
     "year": "2008",
     "date": "2008-07-01",
@@ -1003,7 +1005,7 @@
   {
     "id": "camargo-64606549",
     "title": "Estudo Químico Quântico da Adsorção dos Gases O2  e H2  sobre a Ftalocianina de Alumínio",
-    "authors": "CARVALHO, Valter Henrique; CAMARGO, A. J.; NAPOLITANO, Hamilton Barbosa; OLIVEIRA,Anselmo E. de",
+    "authors": "Valter Henrique Carvalho; A. J. Camargo; Hamilton Barbosa Napolitano; Anselmo E. de Oliveira",
     "journal": "Revista Processos Químicos",
     "year": "2008",
     "date": "2008-01-02",
@@ -1016,7 +1018,7 @@
   {
     "id": "camargo-64606589",
     "title": "Análise Quantitativa do Solvente em Cristais",
-    "authors": "NAPOLITANO, H. B.; OLIVEIRA, S. S.; CAMARGO, A. J.; TRAPANI, S.; OLIVA, G",
+    "authors": "Hamilton B. Napolitano; Solemar S. Oliveira; Ademir J. Camargo; Stefano Trapani; Glaucius Oliva",
     "journal": "Revista Processos Químicos",
     "year": "2007",
     "date": "2007-07-02",
@@ -1029,7 +1031,7 @@
   {
     "id": "camargo-64606562",
     "title": "Estudo teórico químico-quântico das propriedades geométricas e físico-químicas das Ftalocianinas de Co, Cr, Cu, Mn, Ni, Fe, Sc, Ti, VO",
-    "authors": "CAMARGO, A. J.; NAPOLITANO, Hamilton Barbosa; OLIVEIRA, S. S",
+    "authors": "Ademir J. Camargo; Hamilton B. Napolitano; Solemar S. Oliveira",
     "journal": "Revista Processos Químicos",
     "year": "2007",
     "date": "2007-01-02",
@@ -1042,7 +1044,7 @@
   {
     "id": "camargo-64606568",
     "title": "Análise da difração dos Raios X",
-    "authors": "NAPOLITANO, Hamilton Barbosa; CAMARGO, A. J.; VENCATO, Ivo; MASCARENHAS, Y. P.;LARIUCCI, Carlito",
+    "authors": "Hamilton Barbosa Napolitano; A. J. Camargo; Ivo Vencato; Y. P. Mascarenhas; Carlito Lariucci",
     "journal": "Revista Processos Químicos",
     "year": "2007",
     "date": "2007-01-02",
@@ -1055,7 +1057,7 @@
   {
     "id": "camargo-64162403",
     "title": "Theoretical investigation of the intramolecular hydrogen bond formation, non-linear optic properties, and electronic absorption spectra of the 8-hydroxiquinoline",
-    "authors": "Camargo, A.J.; Napolitano, H.B.; Zukerman-Schpector, J.",
+    "authors": "A.J. Camargo; H.B. Napolitano; J. Zukerman-Schpector",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "2007",
     "date": "2007-01-01",
@@ -1068,7 +1070,7 @@
   {
     "id": "lattes-80",
     "title": "Química quântica computacional aplicada à modelagem molecular de fármacos",
-    "authors": "CAMARGO, A. J.; NAPOLITANO, Hamilton Barbosa; OLIVEIRA, S. S",
+    "authors": "A. J. Camargo; Hamilton Barbosa Napolitano; S. S. Oliveira",
     "journal": "ESTUDOS (UCGO.IMPRESSO)",
     "year": "2005",
     "date": "2005-01-01",
@@ -1081,7 +1083,7 @@
   {
     "id": "lattes-81",
     "title": "Validação de Fármacos Polimórficos",
-    "authors": "CAMARGO, A. J.; NAPOLITANO, Hamilton Barbosa; VENCATO, Ivo; LARIUCCI, Carlito; ELLENA, Javier;CUNHA, Silvio",
+    "authors": "A. J. Camargo; Hamilton Barbosa Napolitano; Ivo Vencato; Carlito Lariucci; Javier Ellena; Silvio Cunha",
     "journal": "Estudos (Goiânia)",
     "year": "2005",
     "date": "2005-01-01",
@@ -1094,7 +1096,7 @@
   {
     "id": "camargo-64162406",
     "title": "A quantum chemical and photophysical study of acridine-9-N-methacrylamide",
-    "authors": "Oliveira, H.P.M.; Camargo, A.J.; De Macedo, L.G.M.; Gehlen, M.H.; Da Silva, A.B.F.",
+    "authors": "H.P.M. Oliveira; A.J. Camargo; L.G.M. De Macedo; M.H. Gehlen; A.B.F. Da Silva",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "2004",
     "date": "2004-01-01",
@@ -1107,7 +1109,7 @@
   {
     "id": "camargo-64162404",
     "title": "Study of the O-Ru-N bonding in trans-[Ru(NH3) 4(SO4)L]+ complexes (L=imidazole, histidine and substituted pyridines): A X-ray, EPR, spectroscopic and theoretical MO study",
-    "authors": "Silva, H.A.S.; Carlos, R.M.; Camargo, A.J.; Picchi, C.M.C.; Santos, R.H.D.A.; McGarvey, B.R.; Franco, D.W.",
+    "authors": "H.A.S. Silva; R.M. Carlos; A.J. Camargo; C.M.C. Picchi; R.H.D.A. Santos; B.R. McGarvey; D.W. Franco",
     "journal": "Inorganica Chimica Acta",
     "year": "2004",
     "date": "2004-01-01",
@@ -1120,7 +1122,7 @@
   {
     "id": "camargo-64162418",
     "title": "Reactivity of Radicals Generated on Irradiation of trans-[Ru(NH 3)4(NO2)P(OEt)3](PF6)",
-    "authors": "Carlos, R.M.; Rodrigues Cardoso, D.; Castellano, E.E.; Osti, R.Z.; Camargo, A.J.; Macedo, L.G.; Franco, D.W.",
+    "authors": "R.M. Carlos; D. Rodrigues Cardoso; E.E. Castellano; R.Z. Osti; A.J. Camargo; L.G. Macedo; D.W. Franco",
     "journal": "Journal of the American Chemical Society",
     "year": "2004",
     "date": "2004-01-01",
@@ -1133,7 +1135,7 @@
   {
     "id": "camargo-64162428",
     "title": "Ruthenium tetraammines as a model of nitric oxide donor compounds",
-    "authors": "Toledo, J.C.; Silva, H.A.S.; Scarpellini, M.; Mori, V.; Camargo, A.J.; Bertotti, M.; Franco, D.W.",
+    "authors": "J.C. Toledo; H.A.S. Silva; M. Scarpellini; V. Mori; A.J. Camargo; M. Bertotti; D.W. Franco",
     "journal": "European Journal of Inorganic Chemistry",
     "year": "2004",
     "date": "2004-01-01",
@@ -1146,7 +1148,7 @@
   {
     "id": "camargo-64162395",
     "title": "A Study of Neolignan Compounds with Biological Activity Against Paracoccidioides brasiliensis by Using Quantum Chemical and Chemometric Methods",
-    "authors": "Camargo, A.J.; Honório, K.M.; Mercadante, R.; Molfetta, F.A.; Alves, C.N.; Da Silva, A.B.F.",
+    "authors": "A.J. Camargo; K.M. Honório; R. Mercadante; F.A. Molfetta; C.N. Alves; A.B.F. Da Silva",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2003",
     "date": "2003-01-01",
@@ -1159,7 +1161,7 @@
   {
     "id": "camargo-64162398",
     "title": "A quantum chemical and statistical study of flavonoid compounds (flavones) with anti-HIV activity",
-    "authors": "Souza Jr., J.; De Almeida Santos, R.H.; Ferreira, M.M.C.; Molfetta, F.A.; Camargo, A.J.; Honório, K.M.; Da Silva, A.B.F.",
+    "authors": "J. Souza Jr.; R.H. De Almeida Santos; M.M.C. Ferreira; F.A. Molfetta; A.J. Camargo; K.M. Honório; A.B.F. Da Silva",
     "journal": "European Journal of Medicinal Chemistry",
     "year": "2003",
     "date": "2003-01-01",
@@ -1172,7 +1174,7 @@
   {
     "id": "camargo-64162408",
     "title": "Structure characterization of molecular complexes for non-linear optical materials X-ray analysis and AM1 calculations of 1:1 complexes of 8-hydroxiquinoline (1) and isonicotinamide (2) with 2,4,6-trinitrophenol",
-    "authors": "Carvalho, C.C.; Camargo, A.J.; Teijido, M.V.; Isolani, P.C.; Vicentini, G.; Zukerman-Schpector, J.",
+    "authors": "C.C. Carvalho; A.J. Camargo; M.V. Teijido; P.C. Isolani; G. Vicentini; J. Zukerman-Schpector",
     "journal": "Zeitschrift fur Kristallographie",
     "year": "2003",
     "date": "2003-01-01",
@@ -1185,7 +1187,7 @@
   {
     "id": "lattes-88",
     "title": "Ab initio and chemometric studies of quinone compounds with trypanocidal activity.",
-    "authors": "MOLFETTA, Fábio A; CAMARGO, A. J.; HONÓRIO, K M; WEBER, K C; SILVA, A. B. F da",
+    "authors": "Fábio A. Molfetta; A. J. Camargo; K. M. Honório; K. C. Weber; A. B. F. da Silva",
     "journal": "RBCF. Revista Brasileira de Ciências Farmacêuticas (Cessou em 2008. Cont. ISSN 1984-8250 Brazilian Journal of Pharmaceutical Sciences)",
     "year": "2003",
     "date": "2003-01-01",
@@ -1198,7 +1200,7 @@
   {
     "id": "camargo-64162431",
     "title": "A structure-activity relationship (SAR) study of neolignan compounds with anti-schistosomiasis activity",
-    "authors": "Alves, C.N.; De Macedo, L.G.M.; Honório, K.M.; Camargo, A.J.; Santos, L.S.; Jardim, I.N.; Barata, L.E.S.; Da Silva, A.B.F.",
+    "authors": "C.N. Alves; L.G.M. De Macedo; K.M. Honório; A.J. Camargo; L.S. Santos; I.N. Jardim; L.E.S. Barata; A.B.F. Da Silva",
     "journal": "Journal of the Brazilian Chemical Society",
     "year": "2002",
     "date": "2002-01-01",
@@ -1211,7 +1213,7 @@
   {
     "id": "camargo-64162413",
     "title": "Synthesis, structure, electronic and vibrational spectra of 9-(diethylamino)-benzo(a)phenoxazin-7-ium-5-n-methacrylamide",
-    "authors": "Oliveira, H.P.M.; Camargo, A.J.; Macedo, L.G.; Gehlen, M.H.; Da Silva, A.B.F.",
+    "authors": "H.P.M. Oliveira; A.J. Camargo; L.G. Macedo; M.H. Gehlen; A.B.F. Da Silva",
     "journal": "Spectrochimica Acta - Part A: Molecular and Biomolecular Spectroscopy",
     "year": "2002",
     "date": "2002-01-01",
@@ -1224,7 +1226,7 @@
   {
     "id": "camargo-64162427",
     "title": "A structure-activity relationship (SAR) study of synthetic neolignans and related compounds with biological activity against Escherichia coli",
-    "authors": "Camargo, A.J.; Mercadante, R.; Honório, K.M.; Alves, C.N.; Da Silva, A.B.F.",
+    "authors": "A.J. Camargo; R. Mercadante; K.M. Honório; C.N. Alves; A.B.F. Da Silva",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "2002",
     "date": "2002-01-01",
@@ -1237,7 +1239,7 @@
   {
     "id": "camargo-64162412",
     "title": "A multiple linear regression and partial least squares study of flavonoid compounds with anti-HIV activity",
-    "authors": "Alves, C.N; Pinheiro, J.C; Camargo, A.J; Ferreira, M.M.C; Romero, R.A.F; Da Silva, A.B.F",
+    "authors": "C.N. Alves; J.C. Pinheiro; A.J. Camargo; M.M.C. Ferreira; R.A.F. Romero; A.B.F. Da Silva",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "2001",
     "date": "2001-01-01",
@@ -1250,7 +1252,7 @@
   {
     "id": "camargo-64162425",
     "title": "Molecular orbital calculations, experimental and theoretical UV spectra of granulatimides and didemnimides, biologically active polycyclic heteroaromatic alkaloids from the ascidian Didemnum granulatum",
-    "authors": "Camargo, A.J.; Oliveira, J.H.H.L.; Trsic, M.; Berlinck, R.G.S.",
+    "authors": "A.J. Camargo; J.H.H.L. Oliveira; M. Trsic; R.G.S. Berlinck",
     "journal": "Journal of Molecular Structure",
     "year": "2001",
     "date": "2001-01-01",
@@ -1263,7 +1265,7 @@
   {
     "id": "camargo-64162401",
     "title": "A structure-activity relationship study of HEPT-analog compounds with anti-HIV activity",
-    "authors": "Alves, C.N.; Pinheiro, J.C.; Camargo, A.J.; Ferreira, M.M.C.; Da Silva, A.B.F.",
+    "authors": "C.N. Alves; J.C. Pinheiro; A.J. Camargo; M.M.C. Ferreira; A.B.F. Da Silva",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "2000",
     "date": "2000-01-01",
@@ -1276,7 +1278,7 @@
   {
     "id": "camargo-64162417",
     "title": "Vibrational spectra and ion-pair properties of lithium hexafluorophosphate in ethylene carbonate based mixed-solvent systems for lithium batteries",
-    "authors": "Aroca, R.; Nazri, M.; Nazri, G.A.; Camargo, A.J.; Trsic, M.",
+    "authors": "R. Aroca; M. Nazri; G.A. Nazri; A.J. Camargo; M. Trsic",
     "journal": "Journal of Solution Chemistry",
     "year": "2000",
     "date": "2000-01-01",
@@ -1289,7 +1291,7 @@
   {
     "id": "camargo-64162423",
     "title": "A quantum chemical and statistical study of flavonoid compounds with anti-HIV activity",
-    "authors": "Alves, C.N.; Pinheiro, J.C.; Camargo, A.J.; De Souza, A.J.; Carvalho, R.B.; Da Silva, A.B.F.",
+    "authors": "C.N. Alves; J.C. Pinheiro; A.J. Camargo; A.J. De Souza; R.B. Carvalho; A.B.F. Da Silva",
     "journal": "Journal of Molecular Structure: THEOCHEM",
     "year": "1999",
     "date": "1999-01-01",
@@ -1302,7 +1304,7 @@
   {
     "id": "camargo-64162392",
     "title": "Crystal, Molecular, and Electronic Structure of 1-Acetyl-indoline and Derivatives",
-    "authors": "Torres Moreno, M.M.; Santos, R.H.A.; Gambardella, M.T.P.; Camargo, A.J.; Da Silva, A.B.F.; Trsic, M.",
+    "authors": "M.M. Torres Moreno; R.H.A. Santos; M.T.P. Gambardella; A.J. Camargo; A.B.F. Da Silva; M. Trsic",
     "journal": "Structural Chemistry",
     "year": "1998",
     "date": "1998-01-01",

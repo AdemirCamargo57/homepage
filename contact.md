@@ -1,5 +1,6 @@
 ---
 title: Contact
+description: "Institutional email and academic profiles for Ademir Camargo, State University of Goiás."
 permalink: /contact/
 ---
 <div class="page-heading"><span class="eyebrow">Contact</span><h1>Get in touch</h1><p class="deck">Research, teaching, and academic correspondence.</p></div>

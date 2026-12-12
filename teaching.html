@@ -1,5 +1,6 @@
 ---
 title: Teaching Materials
+description: "Weekly PDF course notes for physical and computational chemistry, from variational methods and molecular dynamics to electronic excitations."
 permalink: /teaching/
 ---
 <div class="page-heading">
@@ -13,7 +14,7 @@ permalink: /teaching/
   <h2 id="weekly-materials">Weekly materials</h2>
   <ol class="resource-list teaching-materials">
     {% for material in materials %}
-    <li>
+    <li id="material-{{ material.week }}">
       <p class="material-meta">Posted <time datetime="{{ material.date | date: '%Y-%m-%d' }}">{{ material.date | date: '%B %-d, %Y' }}</time></p>
       <h3><a href="{{ material.pdf | relative_url }}" target="_blank" rel="noopener noreferrer">{{ material.title | escape }} <span class="material-format">(PDF{% if material.pages %}, {{ material.pages }} pages{% endif %}; opens in a new tab)</span></a></h3>
       <p class="material-description">{{ material.description | escape }}</p>

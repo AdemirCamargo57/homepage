@@ -1,5 +1,6 @@
 ---
 title: Research
+description: "Research in electronic structure, ab initio molecular dynamics, solvation, reactivity, and excited-state dynamics, with links to research software."
 permalink: /research/
 ---
 <div class="page-heading"><span class="eyebrow">Research</span><h1>From electronic structure to molecular behavior</h1><p class="deck">Computational approaches to molecular interactions, chemical reactivity, and the properties of materials.</p></div>
@@ -28,7 +29,7 @@ The programs are maintained on GitHub, where you can find their documentation, s
 
 <ul class="resource-list">
 <li><h3><a href="https://ademircamargo57.github.io/gqteaWinToga/">gqteaWinToga</a></h3><p>Molecular visualization, structural analysis, trajectory processing, and preparation of computational inputs. <a href="https://github.com/AdemirCamargo57/gqteaWinToga">Repository</a></p></li>
-<li><h3><a href="https://github.com/AdemirCamargo57/gqteaMD">gqteaMD</a></h3><p>Program repository, documentation, and available downloads.</p></li>
+<li><h3><a href="https://ademircamargo57.github.io/gqteaMD/">gqteaMD</a></h3><p>Molecular dynamics with velocity Verlet integration and interchangeable force providers, including a classical force field, xTB, and Gaussian. Runs on Linux and WSL2. <a href="https://github.com/AdemirCamargo57/gqteaMD">Repository</a></p></li>
 <li><h3><a href="https://ademircamargo57.github.io/gqteaSHMD/">gqteaSHMD</a></h3></li>
 </ul>
 

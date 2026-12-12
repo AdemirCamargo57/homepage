@@ -14,7 +14,7 @@ with ZipFile(out/'academic-website-preview.zip','w',ZIP_DEFLATED) as z:
     for path in (root/'_site').rglob('*'):
         if path.is_file():z.write(path,path.relative_to(root).as_posix())
     z.write(root/'tools/serve.py','tools/serve.py')
-    z.writestr('START-HERE.txt','Extract this archive, open a terminal in the extracted folder, and run:\n\npython tools/serve.py\n\nThen open http://127.0.0.1:8765/myWebPage/ in your browser.\nPress Ctrl+C in the terminal to stop the preview. Python 3 is required.\nTeaching PDFs open in a new tab and are included in this archive.\n')
+    z.writestr('START-HERE.txt','Extract this archive, open a terminal in the extracted folder, and run:\n\npython tools/serve.py\n\nThen open http://127.0.0.1:8765/homepage/ in your browser.\nPress Ctrl+C in the terminal to stop the preview. Python 3 is required.\nTeaching PDFs open in a new tab and are included in this archive.\n')
 for path in out.glob('*.zip'):
     with ZipFile(path) as z:
         assert not any('Lattes.pdf' in n or n.startswith(('working/','tools/ruby')) for n in z.namelist())

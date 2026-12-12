@@ -1,5 +1,6 @@
 ---
 title: Research Group
+description: "Research areas of the Theoretical and Structural Chemistry Group of Anápolis at the State University of Goiás."
 permalink: /group/
 ---
 <div class="page-heading"><span class="eyebrow">State University of Goiás</span><h1>Theoretical and Structural Chemistry Group of Anápolis</h1><p class="deck">Quantum chemistry and molecular simulation applied to the structure, properties, and reactivity of chemical systems.</p></div>

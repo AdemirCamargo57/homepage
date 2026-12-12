@@ -1,5 +1,6 @@
 ---
 title: Home
+description: "Ademir Camargo, professor of physical chemistry at the State University of Goiás: research, publications, and teaching materials in quantum chemistry and molecular dynamics."
 ---
 <section class="hero" aria-labelledby="intro-title">
   <div>
@@ -27,12 +28,12 @@ title: Home
   <section>
     <span class="eyebrow">Teaching</span><h2>Notes for learning and practice</h2>
     <p>Weekly PDF materials with short introductions to help you find the reading you need. Open a document in a new tab to read it or save a copy.</p>
-    <ul class="resource-list">{% assign materials = site.data.teaching_materials | sort: 'week' %}{% for material in materials limit:3 %}<li><h3><a href="{{ '/teaching/#weekly-materials' | relative_url }}">{{ material.title | escape }}</a></h3><p>PDF{% if material.pages %} · {{ material.pages }} pages{% endif %}</p></li>{% endfor %}</ul>
+    <ul class="resource-list">{% assign materials = site.data.teaching_materials | sort: 'week' %}{% for material in materials limit:3 %}<li><h3><a href="{{ '/teaching/' | relative_url }}#material-{{ material.week }}">{{ material.title | escape }}</a></h3><p>PDF{% if material.pages %} · {{ material.pages }} pages{% endif %}</p></li>{% endfor %}</ul>
     <a href="{{ '/teaching/' | relative_url }}">View all teaching materials →</a>
   </section>
 </div>
 <section class="page-body">
   <div class="section-heading"><h2>Recent publications</h2><a href="{{ '/publications/' | relative_url }}">View all publications →</a></div>
   {% assign recent = site.data.publications | where: 'type', 'journal-article' | sort: 'date' | reverse %}
-  {% for pub in recent limit:3 %}<article class="recent-work"><h3><a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a></h3><p class="meta">{{ pub.journal | escape }} · {{ pub.year }}</p></article>{% endfor %}
+  {% for pub in recent limit:3 %}<article class="recent-work"><h3><a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a></h3><p class="meta">{{ pub.journal | escape }}{% if pub.volume %} {{ pub.volume | escape }}{% if pub.pages %}, {{ pub.pages | escape }}{% endif %}{% endif %} · {{ pub.year }}</p></article>{% endfor %}
 </section>

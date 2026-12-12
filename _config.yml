@@ -1,12 +1,11 @@
 title: Ademir Camargo
 description: Physical chemistry, quantum chemistry, and molecular dynamics at the State University of Goiás.
 url: "https://ademircamargo57.github.io"
-baseurl: "/myWebPage"
+baseurl: "/homepage"
 lang: en-US
 markdown: kramdown
 kramdown:
   input: GFM
-  math_engine: mathjax
 permalink: pretty
 defaults:
   - scope:

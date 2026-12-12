@@ -101,7 +101,7 @@ Reuse the variables in `assets/site.css` rather than introducing near-duplicates
   current navigation order in `_data/navigation.yml`: Home, About, Research,
   Publications, Teaching Materials, Research Group, Contact.
 - Route local links and assets through Liquid's `relative_url` filter so the
-  `/myWebPage` base path works. Use `absolute_url` for canonical URLs. Escape
+  `/homepage` base path works. Use `absolute_url` for canonical URLs. Escape
   data-derived text and attributes, and preserve filename case.
 - Teaching PDFs live in `assets/teaching/`; catalog entries live in
   `_data/teaching_materials.yml`. Use unique increasing integer weeks, an ISO posting

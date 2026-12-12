@@ -1,5 +1,6 @@
 ---
 title: Publications
+description: "Searchable list of journal articles, preprints, and conference papers by Ademir Camargo, with DOI links and downloadable BibTeX."
 permalink: /publications/
 ---
 <div class="page-heading"><span class="eyebrow">Scientific work</span><h1>Publications</h1><p class="deck">Research in theoretical chemistry, molecular modeling, and molecular dynamics.</p><p class="meta">Records from <a href="https://orcid.org/0000-0001-9016-222X">ORCID</a>, supplemented by the supplied Lattes curriculum. <a href="{{ '/assets/publications.bib' | relative_url }}" download>Download bibliography (BibTeX)</a>.</p></div>
@@ -20,7 +21,7 @@ permalink: /publications/
 <article class="publication" data-publication data-year="{{ pub.year }}" data-type="{{ pub.type }}">
   <h3>{% if pub.url != '' %}<a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</h3>
   {% if pub.authors != '' %}<p class="authors">{{ pub.authors | escape }}</p>{% endif %}
-  <p class="journal">{% if pub.journal != '' %}<em>{{ pub.journal | escape }}</em> · {% endif %}{{ pub.year }}</p>
+  <p class="journal">{% if pub.journal != '' %}<em>{{ pub.journal | escape }}</em>{% if pub.volume %} {{ pub.volume | escape }}{% if pub.pages %}, {{ pub.pages | escape }}{% endif %}{% endif %} · {% endif %}{{ pub.year }}</p>
   <div class="pub-links"><span class="tag">{{ pub.type | replace: '-', ' ' | capitalize }}</span>{% if pub.doi != '' %}<a href="https://doi.org/{{ pub.doi | escape }}">DOI: {{ pub.doi | escape }}</a>{% endif %}<a href="{{ pub.bib_path | relative_url }}" download>BibTeX</a></div>
 </article>
 {% endfor %}

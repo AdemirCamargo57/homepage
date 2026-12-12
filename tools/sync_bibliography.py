@@ -15,7 +15,7 @@ for row in rows:
     path=destination/(ident+'.bib')
     if not path.exists() or args.replace:
         def esc(value):return str(value).replace('\\',r'\textbackslash{}').replace('{',r'\{').replace('}',r'\}')
-        fields={'title':row['title'],'author':row['authors'].replace(';',' and '),'journal':row['journal'],'year':row['year'] if row['year']!='Undated' else '', 'doi':row['doi'],'url':row['url']}
+        fields={'title':row['title'],'author':row['authors'].replace(';',' and '),'journal':row['journal'],'volume':row.get('volume',''),'pages':row.get('pages',''),'year':row['year'] if row['year']!='Undated' else '', 'doi':row['doi'],'url':row['url']}
         bib='@'+('article' if row['type']=='journal-article' else 'misc')+'{'+ident+',\n'+',\n'.join('  '+key+' = {'+esc(value)+'}' for key,value in fields.items() if value)+'\n}\n'
         path.write_text(bib,encoding='utf-8')
     combined.append(path.read_text(encoding='utf-8').strip())

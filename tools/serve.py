@@ -9,8 +9,8 @@ ROOT=Path(__file__).resolve().parents[1]/'_site'
 class Handler(SimpleHTTPRequestHandler):
  def __init__(self,*a,**kw): super().__init__(*a,directory=str(ROOT),**kw)
  def do_GET(self):
-  if self.path.startswith('/myWebPage/'):
-   self.path=self.path[len('/myWebPage'):]
+  if self.path.startswith('/homepage/'):
+   self.path=self.path[len('/homepage'):]
   super().do_GET()
-print(f'Preview: http://127.0.0.1:{args.port}/myWebPage/',flush=True)
+print(f'Preview: http://127.0.0.1:{args.port}/homepage/',flush=True)
 ThreadingHTTPServer(('127.0.0.1',args.port),Handler).serve_forever()
