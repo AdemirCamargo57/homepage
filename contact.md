@@ -19,7 +19,7 @@ Anápolis, Goiás, Brazil
 
 - [ORCID · 0000-0001-9016-222X](https://orcid.org/0000-0001-9016-222X)
 - [Currículo Lattes · 4703181040916099](https://lattes.cnpq.br/4703181040916099)
-- [Google Scholar](https://scholar.google.com/citations?user=7bUmneUAAAAJ)
+- [Google Scholar](https://scholar.google.com/citations?user=zYGfNYwAAAAJ)
 - [GitHub · AdemirCamargo57](https://github.com/AdemirCamargo57)
 
 ## Institution

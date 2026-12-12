@@ -4,7 +4,7 @@ A lightweight Jekyll website for GitHub Pages. The interface and teaching materi
 
 ## Current content
 
-The site includes Home, About, Research, Publications, Teaching Materials, Research Group, and Contact pages; 98 journal articles reconciled against the supplied Lattes CV; three separately labeled preprints; one undated conference contribution; and a weekly PDF catalog.
+The site includes Home, About, Research, Publications, Teaching Materials, Research Group, and Contact pages; 103 journal articles (98 reconciled against the supplied Lattes CV and five added from ORCID, OpenAlex, and Crossref); three separately labeled preprints; three conference contributions; and a weekly PDF catalog.
 
 Teaching materials are now published as PDFs supplied by the author. The former Markdown and HTML lessons have been removed. Read `CONTENT_STATUS.md` for the current content status. The group page describes confirmed research areas; it does not invent a current membership list.
 

@@ -33,6 +33,6 @@ Alongside research and teaching, I develop computational tools for molecular ana
 
 ## Academic profiles
 
-[ORCID](https://orcid.org/0000-0001-9016-222X) · [Currículo Lattes](https://lattes.cnpq.br/4703181040916099) · [Google Scholar](https://scholar.google.com/citations?user=7bUmneUAAAAJ) · [GitHub](https://github.com/AdemirCamargo57)
+[ORCID](https://orcid.org/0000-0001-9016-222X) · [Currículo Lattes](https://lattes.cnpq.br/4703181040916099) · [Google Scholar](https://scholar.google.com/citations?user=zYGfNYwAAAAJ) · [GitHub](https://github.com/AdemirCamargo57)
 
 </article>
