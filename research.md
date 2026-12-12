@@ -30,7 +30,7 @@ The programs are maintained on GitHub, where you can find their documentation, s
 <ul class="resource-list">
 <li><h3><a href="https://ademircamargo57.github.io/gqteaWinToga/">gqteaWinToga</a></h3><p>Molecular visualization, structural analysis, trajectory processing, and preparation of computational inputs. <a href="https://github.com/AdemirCamargo57/gqteaWinToga">Repository</a></p></li>
 <li><h3><a href="https://ademircamargo57.github.io/gqteaMD/">gqteaMD</a></h3><p>Molecular dynamics with velocity Verlet integration and interchangeable force providers, including a classical force field, xTB, and Gaussian. Runs on Linux and WSL2. <a href="https://github.com/AdemirCamargo57/gqteaMD">Repository</a></p></li>
-<li><h3><a href="https://ademircamargo57.github.io/gqteaSHMD/">gqteaSHMD</a></h3></li>
+<li><h3><a href="https://ademircamargo57.github.io/gqteaSHMD/">gqteaSHMD</a></h3><p>Automated surface-hopping molecular dynamics from a single input file, from geometry optimization and Wigner sampling of initial conditions to excited-state populations and lifetimes. Uses PySCF for the electronic structure. Runs on Linux and WSL2. <a href="https://github.com/AdemirCamargo57/gqteaSHMD">Repository</a></p></li>
 </ul>
 
 [Browse publications]({{ '/publications/' | relative_url }}) · [Theoretical and Structural Chemistry Group]({{ '/group/' | relative_url }})

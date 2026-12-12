@@ -20,7 +20,7 @@ The group brings together work in theoretical and structural chemistry at the St
 
 [Scientific publications]({{ '/publications/' | relative_url }}) document the group's research collaborations. The [teaching collection]({{ '/teaching/' | relative_url }}) provides supporting material in mathematics, quantum chemistry, and molecular dynamics.
 
-Software documentation and downloads are available through [gqteaWinToga](https://ademircamargo57.github.io/gqteaWinToga/) and the [gqteaMD repository](https://github.com/AdemirCamargo57/gqteaMD).
+Software documentation and downloads are available for [gqteaWinToga](https://ademircamargo57.github.io/gqteaWinToga/), [gqteaMD](https://ademircamargo57.github.io/gqteaMD/), and [gqteaSHMD](https://ademircamargo57.github.io/gqteaSHMD/).
 
 ## Contact
 
